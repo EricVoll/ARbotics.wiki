@@ -1,0 +1,1 @@
+Explain how the REST-Api exaclty works, when it pushes States via ROS, the timing diagram
