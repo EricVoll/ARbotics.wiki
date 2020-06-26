@@ -1,0 +1,1 @@
+Explain how the state messages look and what the values mean. Do not explain what creates them or how they are interpreted (thats done in other pages by their corresponding parts)
