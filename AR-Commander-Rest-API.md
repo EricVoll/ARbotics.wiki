@@ -1,1 +1,1 @@
-Explain the json-bodies, request types etc.
+Explain the json-bodies, resources, URLs etc.
