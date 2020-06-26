@@ -1,0 +1,1 @@
+Explain how run the Demo applications from scratch.
