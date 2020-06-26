@@ -1,5 +1,5 @@
 # Overview
-### [Project Architecture and Overview](Project_Architecture_and_Overview)	 
+### [Project Architecture and Overview](Project-Architecture-and-Overview)	 
 # [Unity components](Unity-components)	
 - [Base](Unity Base)
 - [AR Tooltips](AR_Tooltips)
