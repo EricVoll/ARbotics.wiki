@@ -1,3 +1,5 @@
+This page briefly describes the three/four main parts of the Unity part of this project. Also describe the namespacing system, dependencies and stuff like that.
+
 This is the code documentation of the C# / Unity Side of this project.
 
 The Unity side can be split into 3 logical categories of code.
