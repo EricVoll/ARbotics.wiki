@@ -1,0 +1,1 @@
+Explain the json-bodies, request types etc.
