@@ -1,1 +1,0 @@
-This project can be split into three main parts:
