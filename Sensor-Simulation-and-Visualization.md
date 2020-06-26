@@ -1,0 +1,1 @@
+Describe which sensors can do what, what can be adjusted and configured, how to extract data, whats the entry point into these functionalitites
