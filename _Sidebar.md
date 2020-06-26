@@ -10,3 +10,5 @@
 ### [Communication](Communication)	
 - [State Messages](State-Messages)
 - [AR Commander Rest API](AR-Commander-REST-API)
+
+## [How to get started](How-to-get-started)
