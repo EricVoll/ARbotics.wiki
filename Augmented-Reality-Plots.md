@@ -18,6 +18,7 @@ The extra functionality consist of:
 
 
 The prefab has the following structure:
+
 ![External Plot Prefab](images/tooltip_prefab_structure.JPG)
 
 `BezierExternalPlot` contains an instance of `ToolTipController`. `ToolTipController.ImageRenderer` is used as renderer for an external texture. One might use any script to change this texture but we advise to first check the ROS `TextureProvider`  as an example.
