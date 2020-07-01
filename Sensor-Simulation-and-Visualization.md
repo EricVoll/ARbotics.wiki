@@ -1,11 +1,17 @@
-Describe which sensors can do what, what can be adjusted and configured, how to extract data, whats the entry point into these functionalitites
-In this section Unity Assets such as Camera, 2D lidar and 3D lidar will be described as well as the scripts required to configure. Rest of the page is formatted as: 
-Section 1- describing the overall Sensor Simulation Setup; 
+Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar and 3D lidar deployment. The assets will be described as well as the scripts required to configure. Rest of the page is formatted as: 
+**Section 1-** Describing The Overall Sensor Simulation Setup
 
-Section 2- One by one explanation of scripts;
+**Section 2-** One by One Explanation of Scripts
 
-Section 3- Configurable Parameters
+**Section 3-** Configurable Parameters
 
-Section 4- Demo Scene Explanation
+**Section 4-** Demo Scene Explanation
 
-Section 5- Know Issues
+**Section 5-** Know Issues
+
+# Section 1-** Describing the overall Sensor Simulation Setup
+In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
+
+![Fig 1. Sensor Main Menu](MainMenu.PNG)
+
+Under the Sensor Main Menu sensor to deploy can be selected.
