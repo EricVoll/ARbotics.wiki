@@ -23,8 +23,12 @@ After the selection the selected sensor will pop-up in a pre-defined coordinate 
 Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 ![Fig 3. Camera Options](images\ARRobotInteraction.Sensor\CameraOptions.PNG)
 
-**Frustum**: Allows users to toggle a basic (Camera Frustum)[https://docs.unity3d.com/Manual/UnderstandingFrustum.html] view originating from camera.
-
+**Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
+**Advanced Frustum**: Allows users to toggle more visual camera frustum view originating from the camera. If the camera frustum view is blocked by an asset the rays that interact will become red.
+**Field of View**: As it sounds, this slider option allows to change the Field of View(FoV) of the camera. By default Vertical FoV axis is altered in unity and this option is preserved in our framework.
+**Near Plane**: This slider allows users to change the distance of the near clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow near un-blurred sight.
+**Far Plane**: This slider allows users to change the distance of the far clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow far un-blurred sight.
+**Physical Camera**: This option allows user to alter the Focal Length of the camera, if direct influence to FoV is not preferred or Focal Length of the lenses deployed is available this option can be used.
 ## 2D-Lidar
 
 2D-Lidarsensors allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task.
