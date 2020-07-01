@@ -23,7 +23,7 @@ After the selection the selected sensor will pop-up in a pre-defined coordinate 
 
 Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 
-![Fig 3. Camera Options](images\CameraOptions.JPG)
+![Camera Options](images\CameraOptions.JPG)
 
 **Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
 
