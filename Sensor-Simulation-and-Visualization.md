@@ -8,6 +8,8 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 
 **Section 4-** Known Issues
 
+![External Plot Prefab](images/tooltip_prefab_structure.JPG)
+
 # Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
 
