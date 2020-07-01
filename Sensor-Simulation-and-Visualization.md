@@ -21,7 +21,7 @@ After the selection the selected sensor will pop-up in a pre-defined coordinate 
 ## Camera
 
 Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
-![Fig 3. Camera Options](images\ARRobotInteraction.Sensor\CameraOptions.PNG)
+![Fig 3. Camera Options](images\CameraOptions.PNG)
 
 **Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
 **Advanced Frustum**: Allows users to toggle more visual camera frustum view originating from the camera. If the camera frustum view is blocked by an asset the rays that interact will become red.
