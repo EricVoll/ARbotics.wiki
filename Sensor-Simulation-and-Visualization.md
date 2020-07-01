@@ -9,9 +9,9 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 
 **Section 5-** Know Issues
 
-# Section 1-** Describing the overall Sensor Simulation Setup
+# Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
 
-![Fig 1. Sensor Main Menu](MainMenu.PNG)
+<img style="width:10%;align:left" src=MainMenu.PNG>
 
 Under the Sensor Main Menu sensor to deploy can be selected.
