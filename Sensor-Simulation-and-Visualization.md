@@ -8,8 +8,6 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 
 **Section 4-** Known Issues
 
-![External Plot Prefab](images/tooltip_prefab_structure.JPG)
-
 # Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
 
@@ -25,7 +23,7 @@ After the selection the selected sensor will pop-up in a pre-defined coordinate 
 
 Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 
-![Fig 3. Camera Options](images\CameraOptions.PNG)
+![Fig 3. Camera Options](images\CameraOptions.JPG)
 
 **Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
 
