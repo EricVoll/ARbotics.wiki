@@ -12,6 +12,6 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 # Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
 
-<img style="width:10%;align:left" src=MainMenu.PNG>
+![Sensor Main Menu](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/MainMenu.PNG)
 
 Under the Sensor Main Menu sensor to deploy can be selected.
