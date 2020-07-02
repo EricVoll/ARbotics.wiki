@@ -111,6 +111,12 @@ The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.
 ### Main Menu Interaction
 Below visual illustrates how to operate the Sensor Main Menu initializing a camera sensor:
 
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/Main%20Selection%20Menu.gif">
+</p>
+<p align="center">
+Main Menu Demo
+</p>
 
 
 # Section 4- Known Issues
