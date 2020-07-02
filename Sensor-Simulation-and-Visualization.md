@@ -51,7 +51,7 @@ Camera sensor allows for simulation the field of view that the camera to deploy.
 3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
 
 <p align="center">
-![3D Lidar Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG)
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG">
 </p>
 
 # Section 2- One by One Explanation of Scripts
