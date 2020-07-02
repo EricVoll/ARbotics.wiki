@@ -68,15 +68,39 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `VisionCone.cs`: Makes the interaction calculation as well as the mesh drawing visuals for the 2D Lidar. 
 
-`VisionCone.cs`: M
+`CameraFrustumInGame.cs`: Consists of the functionalities to calculate and draw the "Simple Camera Frustum" view.
 
-`VisionCone.cs`: M
+`CameraMesh.cs`: Deals with the functionalities to calculate and draw the "Advanced Camera Frustum" view.
 
-`VisionCone.cs`: M
+`CameraPropertiesChange.cs`: Camera option selection menu and how the menu operates is dealt in this script.
 
-`VisionCone.cs`: M
+`DrawScript.cs`: This scrip's sole purpose is to draw lines in-game view and real-time. This script is needed to handle the `linerenderer` game objects.
 
-`VisionCone.cs`: M
+`ActivateInactiveObject.cs`: As the name suggests, this script activates a given inactive object based on an event.
+
+`ActivationWithButton.cs`: As the name suggests, this script activates a given inactive object based on a button click-event.
+
+`ClosePanel.cs`: This script disables a panel based on an event. The activation and deactivation script were kept separate to enable easy debugging.
+
+`IsHoveringCheck.cs`: This script checks whether the user pointer is actually hovering one of the sensors. This script is crucial for option selection menu pop-up system.
+
+`MainMenuOpener.cs` and `MMOpen.cs`: Finds and Toggles the Main Sensor Menu. Special attention required here, disabled objects cannot be found.
+
+`OpenPanel.cs`: Enables a disabled game object. 
+
+`ParentingBoolController.cs`: Checks whether the active sensor has a parent or not. 
+
+`ParentingScript.cs`: Deals with parent-child transformation between the robot and the deployed sensor.
+
+`ReadDropdown.cs`: This script reads and saves the DropDown menu selection. The menu is the main sensor selection menu.
+
+`SpecialTrigger.cs`: Part 1 of the connection correction script between the Basic Camera Frustum View and Advanced Camera Frustum View. 
+
+`SpecialTrigger.cs`: 
+
+`SpecialTrigger.cs`: 
+
+`SpecialTrigger.cs`: SpecialTriggerAdvanced
 
 
 # Section 3-** Demo Scene Explanation
