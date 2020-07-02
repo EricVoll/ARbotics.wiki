@@ -104,18 +104,16 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `SensorManager.cs`: Deals with the connection with Main sensor selection menu and sensor initialization.
 
-`SpecialTrigger.cs`: 
+**For the remaining scripts related to 3D Lidar sensor please refer to the original project [github page](https://github.com/ptibom/Lidar-Simulator).
 
-`SpecialTrigger.cs`: 
-
-
-# Section 3-** Demo Scene Explanation
+# Section 3- Demo Scene Explanation
 The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.Sensor/Scenes/` allows the user to showcase the aforementioned features of the sensors and get used to the framework.
 ### Main Menu Interaction
-Below visual illustrates how to operate the Sensor Main Menu
+Below visual illustrates how to operate the Sensor Main Menu initializing a camera sensor:
 
 
-# Section 4-** Known Issues
 
-* In the sensor simulation framework, the option selection menu drowdown bar known to not working visually as intended.
+# Section 4- Known Issues
+
+* In the sensor simulation framework, the option selection menu dropdown bar known to not working visually as intended.
 * Parent-Child connection of a sensor with an object sometimes renders sensor geometry briefly wrongfully.
