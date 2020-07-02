@@ -9,13 +9,13 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 **Section 4-** Known Issues
 
 # Section 1- Describing the overall Sensor Simulation Setup
-In our framework accessing to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1.
+In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1.
 
-![Fig 1. Sensor Main Menu](images\ARRobotInteraction.Sensor\SensorMainMenu.PNG)
+![Fig 1. Sensor Main Menu](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG)
 
 Under the Sensor Main Menu options for sensors to deploy can be selected. This is shown in Fig 2. below.
 
-![Fig 2. Sensor Main Menu Options](images\ARRobotInteraction.Sensor\SensorMainMenu_Selection.PNG)
+![Fig 2. Sensor Main Menu Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG)
 
 After the selection, the selected sensor will pop-up in a pre-defined coordinate in your visual environment and at (0,0,0) in runtime. There 3 sensor categories to mention.
 
@@ -23,7 +23,7 @@ After the selection, the selected sensor will pop-up in a pre-defined coordinate
 
 Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 
-![Camera Options](images\CameraOptions.JPG)
+![Camera Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG)
 
 **Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
 
@@ -41,11 +41,21 @@ Camera sensor allows for simulation the field of view that the camera to deploy.
 
 2D-Lidar sensor allows user to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar is intuitive and these options can be seen in Fig 4. below.
 
-![Camera Options](images\2DLidarOptions.JPG)
+![2D Lidar Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG)
 
 **Vision Angle**: Horizontal visual arc that the sensor sees. Increased values resulting in wider view FoV for the sensor.  
 
 **Sight Depth**: This option refers to the depth of the lasers that originate from the lidar. The intersection with Unity assets depends on this parameter.
 
 ## 3D-Lidar
-3D-Lidarsensors allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task.
+3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
+
+![3D Lidar Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG)
+
+# Section 2- One by One Explanation of Scripts
+
+In this section the main purpose of the written and used scripts will be explained.
+
+`s`:bla
+
+`fe`:bla
