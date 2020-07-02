@@ -12,7 +12,9 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 In our framework access to the sensors are easily done with a _Sensor Main Menu_ as in Fig 1.
 
 ![Fig 1. Sensor Main Menu](images\ARRobotInteraction.Sensor\SensorMainMenu.PNG)
+
 ![Fig 1. Sensor Main Menu](images\WhyItsNotworking.JPG)
+
 Under the Sensor Main Menu options for sensors to deploy can be selected. This is shown in Fig 2. below.
 
 ![Fig 2. Sensor Main Menu Options](images\ARRobotInteraction.Sensor\SensorMainMenu_Selection.PNG)
