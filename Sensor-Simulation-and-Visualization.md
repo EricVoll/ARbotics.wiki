@@ -96,11 +96,17 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `SpecialTrigger.cs`: Part 1 of the connection correction script between the Basic Camera Frustum View and Advanced Camera Frustum View. 
 
+`SpecialTriggerAdvanced.cs`: Part 2 of the connection correction script. 
+
+`ToStop.cs`: Is a script that stops the rotation of the 3D lidar.
+
+`SpecialTrigger.cs`: 
+
 `SpecialTrigger.cs`: 
 
 `SpecialTrigger.cs`: 
 
-`SpecialTrigger.cs`: SpecialTriggerAdvanced
+`SpecialTrigger.cs`: 
 
 
 # Section 3-** Demo Scene Explanation
