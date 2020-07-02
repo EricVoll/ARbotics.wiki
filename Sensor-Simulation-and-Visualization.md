@@ -50,6 +50,8 @@ Camera sensor allows for simulation the field of view that the camera to deploy.
 ## 3D-Lidar
 3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
 
+**Note**: All the scripts in `/Tooltips/Assets/ARRobotInteraction.Sensor/Scripts/3DLidarSensor/` are originating from [the original 3D Lidar Repository](https://github.com/ptibom/Lidar-Simulator)
+
 <p align="center">
 <img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="600" height="700">
 </p>
@@ -58,10 +60,32 @@ Camera sensor allows for simulation the field of view that the camera to deploy.
 3D Lidar Options
 </p>
 
-# Section 2- One by One Explanation of Scripts
+# Section 2- Explanation of Scripts
 
 In this section, the main purpose of the written and used scripts will be explained.
 
-`s`:bla
+`Change2DLidarProperties.cs`: Deals with the reading and assigning the properties for 2D Lidar. Coming from the option selection menu
 
-`fe`:bla
+`VisionCone.cs`: Makes the interaction calculation as well as the mesh drawing visuals for the 2D Lidar. 
+
+`VisionCone.cs`: M
+
+`VisionCone.cs`: M
+
+`VisionCone.cs`: M
+
+`VisionCone.cs`: M
+
+`VisionCone.cs`: M
+
+
+# Section 3-** Demo Scene Explanation
+The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.Sensor/Scenes/` allows the user to showcase the aforementioned features of the sensors and get used to the framework.
+### Main Menu Interaction
+Below visual illustrates how to operate the Sensor Main Menu
+
+
+# Section 4-** Known Issues
+
+* In the sensor simulation framework, the option selection menu drowdown bar known to not working visually as intended.
+* Parent-Child connection of a sensor with an object sometimes renders sensor geometry briefly wrongfully.
