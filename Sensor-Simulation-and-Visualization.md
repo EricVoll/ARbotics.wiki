@@ -100,9 +100,9 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `ToStop.cs`: Is a script that stops the rotation of the 3D lidar.
 
-`SpecialTrigger.cs`: 
+`ISensorDataPublisher.cs`: Deals with the publication of the sensor data back to ROS side.
 
-`SpecialTrigger.cs`: 
+`SensorManager.cs`: Deals with the connection with Main sensor selection menu and sensor initialization.
 
 `SpecialTrigger.cs`: 
 
