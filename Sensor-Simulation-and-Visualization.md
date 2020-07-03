@@ -9,55 +9,75 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 **Section 4-** Known Issues
 
 # Section 1- Describing the overall Sensor Simulation Setup
-In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1.
+In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
 
-![Fig 1. Sensor Main Menu](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG)
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="280">
+</p>
+<p align="center">
+<b>Fig 1. Sensor Main Menu</b>
+</p>
 
-Under the Sensor Main Menu options for sensors to deploy can be selected. This is shown in Fig 2. below.
+Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropwdown menu can be extended.
 
-![Fig 2. Sensor Main Menu Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG)
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG" width="450" height="280">
+</p>
+<p align="center">
+<b>Fig 2. Sensor Main Menu Options</b>
+</p>
 
 After the selection, the selected sensor will pop-up in a pre-defined coordinate in your visual environment and at (0,0,0) in runtime. There 3 sensor categories to mention.
 
 ## Camera
 
-Camera sensor allows for simulation the field of view that the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. Camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
+Camera sensor allows for the simulation of the Field of View (FoV) of the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. The camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 
-![Camera Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG)
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG" width="450" height="380">
+</p>
+<p align="center">
+<b>Fig 3. Camera Options</b>
+</p>
 
 **Frustum**: Allows users to toggle a basic [Camera Frustum](https://docs.unity3d.com/Manual/UnderstandingFrustum.html) view originating from the camera.
 
 **Advanced Frustum**: Allows users to toggle more visual camera frustum view originating from the camera. If the camera frustum view is blocked by an asset the rays that interact will become red.
 
-**Field of View**: As it sounds, this slider option allows to change the Field of View(FoV) of the camera. By default Vertical FoV axis is altered in unity and this option is preserved in our framework.
+**Field of View**: As it sounds, this slider option allows us to change the FoV of the camera. By default Vertical FoV axis is altered in unity and this option is preserved in our framework.
 
 **Near Plane**: This slider allows users to change the distance of the near clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow near un-blurred sight.
 
 **Far Plane**: This slider allows users to change the distance of the far clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow far un-blurred sight.
 
-**Physical Camera**: This option allows user to alter the Focal Length of the camera, if direct influence to FoV is not preferred or Focal Length of the lenses deployed is available this option can be used.
+**Physical Camera**: This option allows users to alter the Focal Length of the camera, if direct influence to FoV is not preferred or Focal Length of the lenses deployed is available this option can be used.
 
 ## 2D-Lidar
 
-2D-Lidar sensor allows user to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar is intuitive and these options can be seen in Fig 4. below.
+2D-Lidar sensor allows users to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar are intuitive and these options can be seen in Fig 4. below.
 
-![2D Lidar Options](https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG)
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="380">
+</p>
+<p align="center">
+<b>Fig 4. 2D Lidar Options</b>
+</p>
 
 **Vision Angle**: Horizontal visual arc that the sensor sees. Increased values resulting in wider view FoV for the sensor.  
 
 **Sight Depth**: This option refers to the depth of the lasers that originate from the lidar. The intersection with Unity assets depends on this parameter.
 
 ## 3D-Lidar
-3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
+3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. The user interface is arranged to suit our framework. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
 
 **Note**: All the scripts in `/Tooltips/Assets/ARRobotInteraction.Sensor/Scripts/3DLidarSensor/` are originating from [the original 3D Lidar Repository](https://github.com/ptibom/Lidar-Simulator)
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="600" height="700">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="500">
 </p>
 
 <p align="center">
-3D Lidar Options
+<b>Fig 5. 3D Lidar Options</b>
 </p>
 
 # Section 2- Explanation of Scripts
@@ -79,6 +99,8 @@ In this section, the main purpose of the written and used scripts will be explai
 `ActivateInactiveObject.cs`: As the name suggests, this script activates a given inactive object based on an event.
 
 `ActivationWithButton.cs`: As the name suggests, this script activates a given inactive object based on a button click-event.
+
+`ActivationWithTimer.cs`: 
 
 `ClosePanel.cs`: This script disables a panel based on an event. The activation and deactivation script were kept separate to enable easy debugging.
 
@@ -102,7 +124,7 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `ISensorDataPublisher.cs`: Deals with the publication of the sensor data back to ROS side.
 
-`SensorManager.cs`: Deals with the connection with Main sensor selection menu and sensor initialization.
+`SensorManager.cs`: Deals with the connection with the Sensor Main Menu and sensor initialization.
 
 **For the remaining scripts related to 3D Lidar sensor please refer to the original project [github page](https://github.com/ptibom/Lidar-Simulator).**
 
@@ -115,9 +137,29 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 <img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/Main%20Selection%20Menu.gif">
 </p>
 <p align="center">
-Main Menu Demo
+<b>Main Menu Demo</b>
 </p>
 
+## Camera Sensor Features
+
+An illustration of how to access camera option menu is shown below:
+
+The _Basic Camera Frustum View_ feature and related options are shown below:
+
+The _Advanced Camera Frustum View_ feature and related options can be seen below:
+
+## 2D Lidar Sensor Features
+An illustration of how to access the 2D Lidar options menu is given as:
+
+Toggling the FoV of the 2D Lidar and related options are illustrated in the below visual:
+
+## 3D Lidar Sensor Capabilities
+
+How to access the 3D Lidar options menu is shown below:
+
+The control interface of the 3D Lidar is illustrated in the visual:
+
+The collected Collision Point cloud from the environment is accessed as in the visual.
 
 # Section 4- Known Issues
 
