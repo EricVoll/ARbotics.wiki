@@ -142,11 +142,34 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 
 ## Camera Sensor Features
 
-An illustration of how to access the camera options menu is shown below:
+An illustration of how to access the camera options menu is shown in the visual below. The access to the option menus is a timer on the sensor itself.
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif">
+</p>
+<p align="center">
+<b>Camera Options Menu</b>
+</p>
+
 
 The _Basic Camera Frustum View_ feature and related options are shown below:
 
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/BasicFrustumView.gif">
+</p>
+<p align="center">
+<b>Basic Camera Frustum View</b>
+</p>
+
 The _Advanced Camera Frustum View_ feature and related options can be seen below:
+
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/AdvancedFrustumView.gif">
+</p>
+<p align="center">
+<b>Advanced Camera Frustum View</b>
+</p>
+
+
 
 ## 2D Lidar Sensor Features
 An illustration of how to access the 2D Lidar options menu is given as:
