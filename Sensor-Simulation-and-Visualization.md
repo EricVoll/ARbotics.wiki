@@ -57,7 +57,7 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 2D-Lidar sensor allows users to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar are intuitive and these options can be seen in Fig 4. below.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="380">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="320">
 </p>
 <p align="center">
 <b>Fig 4. 2D Lidar Options</b>
@@ -73,7 +73,7 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 **Note**: All the scripts in `/Tooltips/Assets/ARRobotInteraction.Sensor/Scripts/3DLidarSensor/` are originating from [the original 3D Lidar Repository](https://github.com/ptibom/Lidar-Simulator)
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="500">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="450">
 </p>
 
 <p align="center">
@@ -174,15 +174,41 @@ The _Advanced Camera Frustum View_ feature and related options can be seen below
 ## 2D Lidar Sensor Features
 An illustration of how to access the 2D Lidar options menu is given as:
 
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarMenu.gif">
+</p>
+<p align="center">
+<b>2D Lidar Menu Access</b>
+</p>
+
 Toggling the FoV of the 2D Lidar and related options are illustrated in the below visual:
+
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.gif">
+</p>
+<p align="center">
+<b>2D Lidar Features</b>
+</p>
 
 ## 3D Lidar Sensor Capabilities
 
 How to access the 3D Lidar options menu is shown below:
 
-The control interface of the 3D Lidar is illustrated in the visual:
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptionMenu.gif">
+</p>
+<p align="center">
+<b>3D Lidar Menu Access</b>
+</p>
 
-The collected Collision Point cloud from the environment is accessed as in the visual.
+The control interface of the 3D Lidar and the collected point cloud is illustrated in the visual:
+
+<p align="center">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarFeatures.gif">
+</p>
+<p align="center">
+<b>3D Lidar Features</b>
+</p>
 
 # Section 4- Known Issues
 
