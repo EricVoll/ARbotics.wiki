@@ -12,7 +12,7 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="280">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="250">
 </p>
 <p align="center">
 <b>Fig 1. Sensor Main Menu</b>
@@ -46,9 +46,9 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 
 **Field of View**: As it sounds, this slider option allows us to change the FoV of the camera. By default Vertical FoV axis is altered in unity and this option is preserved in our framework.
 
-**Near Plane**: This slider allows users to change the distance of the near clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow near un-blurred sight.
+**Near Plane**: This slider allows users to change the distance of the near clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow near un-blurred sight. (Distance, m)
 
-**Far Plane**: This slider allows users to change the distance of the far clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow far un-blurred sight.
+**Far Plane**: This slider allows users to change the distance of the far clipping plane from the camera. This option allows to simulated cameras that have lenses that don't allow far un-blurred sight.(Distance, m)
 
 **Physical Camera**: This option allows users to alter the Focal Length of the camera, if direct influence to FoV is not preferred or Focal Length of the lenses deployed is available this option can be used.
 
@@ -63,9 +63,9 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 <b>Fig 4. 2D Lidar Options</b>
 </p>
 
-**Vision Angle**: Horizontal visual arc that the sensor sees. Increased values resulting in wider view FoV for the sensor.  
+**Vision Angle**: Horizontal visual arc that the sensor sees. Increased values resulting in wider view FoV for the sensor. (Angle, deg)  
 
-**Sight Depth**: This option refers to the depth of the lasers that originate from the lidar. The intersection with Unity assets depends on this parameter.
+**Sight Depth**: This option refers to the depth of the lasers that originate from the lidar. The intersection with Unity assets depends on this parameter. (Distance, m)
 
 ## 3D-Lidar
 3D-Lidar sensor is a sensor that is originating from the [bachelor thesis](http://publications.lib.chalmers.se/records/fulltext/251700/251700.pdf) which the work for the thesis is shared under [this reporisatory](https://github.com/ptibom/Lidar-Simulator) all their work is published under the MIT Licence. The user interface is arranged to suit our framework. With this sensor, there are different options to configure from rotation speed to angle offset between rays. The options can be seen in Fig. 5 below. It should be noted that the sensor is not optimized for onboard deployment due to the high computational cost.
@@ -130,7 +130,7 @@ In this section, the main purpose of the written and used scripts will be explai
 
 # Section 3- Demo Scene Explanation
 The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.Sensor/Scenes/` allows the user to showcase the aforementioned features of the sensors and get used to the framework.
-### Main Menu Interaction
+## Main Menu Interaction
 Below visual illustrates how to operate the Sensor Main Menu initializing a camera sensor:
 
 <p align="center">
@@ -142,7 +142,7 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 
 ## Camera Sensor Features
 
-An illustration of how to access camera option menu is shown below:
+An illustration of how to access the camera options menu is shown below:
 
 The _Basic Camera Frustum View_ feature and related options are shown below:
 
