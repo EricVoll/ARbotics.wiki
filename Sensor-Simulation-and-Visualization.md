@@ -1,12 +1,4 @@
-Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar and 3D lidar deployment. The assets will be described as well as the scripts required to configure. Rest of the page is formatted as: 
-
-**Section 1-** The Overall Sensor Simulation Setup
-
-**Section 2-** One by One Explanation of Scripts
-
-**Section 3-** Demo Scene Explanation
-
-**Section 4-** Known Issues
+Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar and 3D lidar deployment. The assets and their usage will be described. The overall structure consists of a Sensor Main Menu, Individual Sensor Option Menus and the sensors.  
 
 # Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
@@ -100,8 +92,6 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `ActivationWithButton.cs`: As the name suggests, this script activates a given inactive object based on a button click-event.
 
-`ActivationWithTimer.cs`: 
-
 `ClosePanel.cs`: This script disables a panel based on an event. The activation and deactivation script were kept separate to enable easy debugging.
 
 `IsHoveringCheck.cs`: This script checks whether the user pointer is actually hovering one of the sensors. This script is crucial for option selection menu pop-up system.
@@ -110,9 +100,11 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `OpenPanel.cs`: Enables a disabled game object. 
 
+`OpenPanelWithTimer.cs`: Deals with enabling a game object based on a predefined timer. (e.g Pop-up sensor option menus after 3.5 seconds.) 
+
 `ParentingBoolController.cs`: Checks whether the active sensor has a parent or not. 
 
-`ParentingScript.cs`: Deals with parent-child transformation between the robot and the deployed sensor.
+`ParentingScript.cs`: Deals with parent-child transformation between the robot and the deployed sensor. (The parent object has to `Robot` tagged.)
 
 `ReadDropdown.cs`: This script reads and saves the DropDown menu selection. The menu is the main sensor selection menu.
 
