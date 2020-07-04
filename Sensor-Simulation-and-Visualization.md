@@ -144,7 +144,7 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 
 An illustration of how to access the camera options menu is shown in the visual below. The access to the option menus is a timer on the sensor itself.
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif">
+<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif" width="600" height="425">
 </p>
 <p align="center">
 <b>Camera Options Menu</b>
