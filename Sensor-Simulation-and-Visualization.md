@@ -132,7 +132,7 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 <b>Main Menu Demo</b>
 </p>
 
-## Camera Sensor Features
+## Camera Sensor Capabilities
 
 An illustration of how to access the camera options menu is shown in the visual below. The access to the option menus is a timer on the sensor itself.
 <p align="center">
@@ -141,7 +141,6 @@ An illustration of how to access the camera options menu is shown in the visual 
 <p align="center">
 <b>Camera Options Menu</b>
 </p>
-
 
 The _Basic Camera Frustum View_ feature and related options are shown below:
 
@@ -163,7 +162,7 @@ The _Advanced Camera Frustum View_ feature and related options can be seen below
 
 
 
-## 2D Lidar Sensor Features
+## 2D Lidar Sensor Capabilities
 An illustration of how to access the 2D Lidar options menu is given as:
 
 <p align="center">
