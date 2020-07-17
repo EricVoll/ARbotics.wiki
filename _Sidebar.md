@@ -2,7 +2,7 @@
 ### [Project Architecture and Overview](Project-Architecture-and-Overview)	 
 ### [Unity components](Unity-components)	
 - [Base](Unity-Base)
-- [AR Plots](Agumented-Reality-Plots)
+- [AR Plots](Augmented-Reality-Plots)
 - [Sensor simulation & visualization](Sensor-Simulation-and-Visualization)
 ### [Off device components](Off-device-components)	
 - [Docker components](Docker-components)
