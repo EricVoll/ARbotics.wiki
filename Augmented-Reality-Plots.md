@@ -51,3 +51,8 @@ This example finds two game objects and attaches plots to them that are availabl
 
 Tooltips may be enabled and disabled by the user:
 ![Tooltip Move](images/external_plot_show_hide.gif)
+
+
+## Data Flow
+The plots listen directly to a ros topic. Such a topic needs to provide base64 encoded image data of type `std_msgs/String`. We choose less optimal format compared to the ROS image message types, because it is supported by any 3rd party ROS library and allows clients without installed ROS / Catkin toolchain to send messages.
+In our case we stream data using [roslibpy](https://roslibpy.readthedocs.io/en/latest/) which can be installed quickly via `pip`.
