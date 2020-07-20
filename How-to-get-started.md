@@ -80,6 +80,7 @@ and enter the device IP address here:
 
 
 # Import a new Robot
-
-
+One caviat of this framework at the moment is that robot models have to be imported once in editor mode, before they can be used in a built application.
+For this we prepared a Unity-project called `RosSharpRobotImporter`, which contains a (minimally) modified version of the original ROS# repository. 
+![](images/robotImport1.png)
 
