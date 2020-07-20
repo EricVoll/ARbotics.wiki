@@ -1,4 +1,4 @@
-#### Responsibility: 
+### Responsibility: 
 The following task are done by the AR-Manager: 
 
 - Monitoring all containers and tracking the systems state. 
@@ -6,16 +6,59 @@ The following task are done by the AR-Manager:
 - Offering REST-User Interface. 
 - Publishing the systems state.
 
-#### Components: 
+### Components: 
 We introduced the term ROS-Component and Unity-Component. Each component offers a certain functunality that can be started. ROS-Components are contained in Docker-Containers. A short example and further reference on how to virtualize your application code is given in [Registering new Containers](Registering-new-Containers). Each component has to be configured by the user container and registered to the AR-Manager by the user. How to register new components is illustrated in [Registering new Containers](Registering-new-Containers) and can be performed on-and offline.
 
-#### Instances:
+Each component includes the following information: 
+```
+@dataclass_json
+class AvailCompInfo:
+	pretty_name: str     # Unique name for GUI
+	max_instances: int   # Max number of instances of this component
+	instances: int       # Number of currently active instances
+	comp_type: str       # ros or unity
+```
+ROS components additionally contain information about the URDF and how to start the container. 
+```
+@dataclass_json
+class RosCompInfo:
+	urdf_stat: str       # URDF describing the component
+	docker: dict         # Docker run information
+```
+
+### Instances:
 Instancating an availalbe component creats an instance of the given component. This allows running mutiple instances of the same component. For example mutiple robots or sensors of the same kind in parallel. 
 Instances can be started and stopped via the REST-API which is documented in the [Communication](Communication) section.
 
-#### Systems State: 
+An instance contains the following information and is linked to the component it is created from: 
+```
+@dataclass_json
+class InstInfo:
+	inst_id : int     # unique ID 
+	start_time: float # time when the instance was started
+	stop_time: float  # time when the instance was stopped
+	active: bool      # indicates activity
+	running: bool     # indicates running
+	killed: bool      # indicates terminated
+	stop: bool        # indicates external stop signal received
+	urdf_dyn: str     # urdf containing costume XML tags
+```
+
+### Systems State: 
 The systems state is represented by the configured Compnents and running Instances. The state is summarized as an state message and pubished via an AR-Manager ros-node and accessibible via the REST-API.
 
-
 More information about State Messages representing the systems state and how to modify the state of the system via a REST-API can be found in the Communication section. 
+
+### Implementation Details:
+#### REST-API: 
+To Implement the REST-API we used [Flask](https://flask.palletsprojects.com/en/1.1.x/) an OpenSource lightweight python web development framework.
+#### Virtualizing the AR-Manager: 
+To allow the AR-Manager to start and stop containers on the host system, we had to break the sandbox between the host system and the AR-Manager container. We included the running docker daemon of the host system into the AR-Manager container. This can be done in the docker run commandd by mapping the following volume:
+```
+volumes:
+   - /var/run/docker.sock:/var/run/docker.soc
+```
+This is currently only tested under linux.
+
+For more information about the [docker run command](https://docs.docker.com/engine/reference/run/)
 
