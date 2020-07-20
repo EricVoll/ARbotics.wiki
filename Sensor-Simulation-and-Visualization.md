@@ -1,4 +1,4 @@
-Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar and 3D lidar deployment. The assets and their usage will be described. The overall structure consists of a Sensor Main Menu, Individual Sensor Option Menus and the sensors.  
+Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 2D lidar, and 3D lidar deployment. The assets and their usage will be described. The overall structure consists of a Sensor Main Menu, Individual Sensor Option Menus, and the sensors.  
 
 # Section 1- Describing the overall Sensor Simulation Setup
 In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
@@ -10,7 +10,7 @@ In our framework access to the sensors is easily done with a _Sensor Main Menu_ 
 <b>Fig 1. Sensor Main Menu</b>
 </p>
 
-Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropwdown menu can be extended.
+Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropdown menu can be extended.
 
 <p align="center">
 <img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG" width="450" height="280">
@@ -84,9 +84,9 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `CameraMesh.cs`: Deals with the functionalities to calculate and draw the "Advanced Camera Frustum" view.
 
-`CameraPropertiesChange.cs`: Camera option selection menu and how the menu operates is dealt in this script.
+`CameraPropertiesChange.cs`: Camera option selection menu and how the menu operates are dealt with in this script.
 
-`DrawScript.cs`: This scrip's sole purpose is to draw lines in-game view and real-time. This script is needed to handle the `linerenderer` game objects.
+`DrawScript.cs`: This scrip's sole purpose is to draw lines of in-game view and real-time. This script is needed to handle the `linerenderer` game objects.
 
 `ActivateInactiveObject.cs`: As the name suggests, this script activates a given inactive object based on an event.
 
@@ -94,7 +94,7 @@ In this section, the main purpose of the written and used scripts will be explai
 
 `ClosePanel.cs`: This script disables a panel based on an event. The activation and deactivation script were kept separate to enable easy debugging.
 
-`IsHoveringCheck.cs`: This script checks whether the user pointer is actually hovering one of the sensors. This script is crucial for option selection menu pop-up system.
+`IsHoveringCheck.cs`: This script checks whether the user pointer is actually hovering one of the sensors. This script is crucial for the option selection menu pop-up system.
 
 `MainMenuOpener.cs` and `MMOpen.cs`: Finds and Toggles the Main Sensor Menu. Special attention required here, disabled objects cannot be found.
 
