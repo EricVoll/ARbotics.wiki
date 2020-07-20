@@ -32,9 +32,26 @@ Preparing the client and the server can be done simultaneously.
 ```
 git clone https://github.com/EricVoll/ARbotics
 cd ARbotics/Docker
+```
+In `ARbotics/Docker/swagger_config/AR-Manager_swagger_cfg.json` change the value of `servers.url`
+to  `<server ip/url>:5001` or 
+use the swagger-ui functionality to change the ip to the server ip if it is not running on localhost:
+![](images/swagger-ui_ip.png)
+
+Start the system with the command:
+```
 docker-compose up
 ```
-Open the Swagger API at `<server ip>:5001`
+
+Open the Swagger API at `<server ip/url>:5001`
+
+Spawn a new robot (here UR5) by sending a POST request to `/Instances`:
+![](images/REST-Post-Instance.png)
+
+
+You can start a demo scene in unity now to verify that the robot is up and running. 
+It should appear shortly after the scene is started.
+We recommend to use `HololensEmpty` for this test.
 
 ## Client Steps
 ```
@@ -61,6 +78,9 @@ git clone https://github.com/EricVoll/ARbotics
 
   if the `SensorsProfile` is not selected, use the right-click `Reimport` functionality on profiles:
   ![](images/sensors_profile_bug_2.png)
+
+  Also make sure that the `DefaultMixedRealitySpatialAwarenessSystemProfile` is selected if the profile was not there:
+  ![](images/dmrsasp_profile_bug.png)
 
 
 - Change the ROS bridge server IPv4 / URL to point to your server:
@@ -90,6 +110,15 @@ and enter the device IP address here:
 ![](images/vs_properties_menu.png)
 ![](images/vs_ip_address_field.png)
 
+Visual Studio uses the ip for debugging as well as release builds!
+Boot the Hololens and keep it awake during the build, the final bundle will be directly deployed to the HMD.
+We recommend to use the app `Microsoft HoloLens` to connect to the device simultaneously to check its state.
+![](images/hololens_app.png)
+
+# Python Script
+After you see a robot up and running, use the python for prototyping. 
+We provide an example script [here](https://github.com/EricVoll/ARbotics/blob/master/Python/roslibpy/send_euclidean_goal_pose.py).
+It allows to show enable / disable data sources via python and display plots in the AR world. This script is meant to be executed on your developer laptop. It communicates with the rosbridge server. The IP has to be configured in the script. The script also shows how to efficiently plot data using MatplotLib.
 
 # Import a new Robot
 One caviat of this framework at the moment is that robot models have to be imported once in editor mode, before they can be used in a built application.
