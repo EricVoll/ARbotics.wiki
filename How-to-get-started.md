@@ -13,12 +13,15 @@ We recommend using Linux for this machine but it  can be the same computer as th
 ## Development Machine (Windows)
 Might work with the new (2020) Unity for Linux versions, but we could not test it during development.
 
-- Install [Unity](https://unity3d.com/de/get-unity/download) version: 2019.3.7f1 (newer versions probably work. Experience shows, that upgrades might break things)
+- Install [Unity](https://unity3d.com/de/get-unity/download) version: TODO VERSION
 - Install python 3 (we recommend [miniconda](https://docs.conda.io/en/latest/miniconda.html))
 - Install python packages: `pip install roslibpy TODO OTHER PACKAGES`
 
 - Download the [MRTK](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases) V 2.3.
   We need the 4 `*.unitypackage` files.
+
+- Install Visual Studio (we used the community edition). 
+  We provide a working modules config [here](https://github.com/EricVoll/ARbotics/blob/master/.config/.vsconfig).
 
 
 # Unity Build Phase
@@ -64,8 +67,14 @@ git clone https://github.com/EricVoll/ARbotics
 
 
 # Hololens Build Phase
-Open the generated C++ project in your build destination.
+Open the generated C++ project in your build destination. Switch the build mode in Visual Studio to:
 
+![](images/remote_machine_build.png)
+
+and enter the device IP address here:
+
+![](images/vs_properties_menu.png)
+![](images/vs_ip_address_field.png)
 
 
 
