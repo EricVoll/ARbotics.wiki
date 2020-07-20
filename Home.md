@@ -1,3 +1,3 @@
-Welcome to the 3D_Vision_AR_RobotVis wiki!
+Welcome to the ARbotics wiki!
 
-In this wiki you can find, more detailed information of how to operate our framework as well as, showcase visuals for the end-result. For this please refer to the subpages.
+In this wiki you can find detailed information on how to use the framework, how it works in the backend and how to get started. Please navigate to the sub-pages using the menu on the right hand side.
