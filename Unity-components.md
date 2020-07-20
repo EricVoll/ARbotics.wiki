@@ -1,9 +1,10 @@
-This page briefly describes the three/four main parts of the Unity part of this project. Also describe the namespacing system, dependencies and stuff like that.
+This page briefly describes the three main parts of the Unity part of this project.
 
 This is the code documentation of the C# / Unity Side of this project.
 
-The Unity side can be split into 3 logical categories of code.
-1. AR Commander (`namespace: ARRobotInteraction.Base`) 
-2. Data Visualization (`namespace: ARRobotInteraction.Data`)
-3. Sensors (`namespace: ARRobotInteraction.Sensor`)
+The Unity side can be split into 3 categories.
+1. ARRobotInteraction.Base: Communication, URDF handling (synching and build up), ROS# 
+2. ARRobotInteraction.Data: Data visualization (plots)
+3. ARRobotInteraction.Sensor: Sensor simulation and visualization
+
 Additionally there is the Ros# library, which was massivley changed from its original repository to be runtime capable.
