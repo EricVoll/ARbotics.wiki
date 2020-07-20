@@ -120,6 +120,20 @@ We recommend using the app `Microsoft HoloLens` to connect to the device simulta
 After you see a robot up and running, use the python for prototyping. 
 We provide an example script [here](https://github.com/EricVoll/ARbotics/blob/master/Python/roslibpy/send_euclidean_goal_pose.py).
 It allows us to show enable / disable data sources via python and display plots in the AR world. This script is meant to be executed on your developer laptop. It communicates with the rosbridge server. The IP has to be configured in the script. The script also shows how to efficiently plot data using MatplotLib.
+To run the script on your local machine install the provided conda-environment with the following command:
+```
+conda env create -f .config/conda-ARbotics.yml
+```
+This will create a conda env with the name ARbotics. 
+``` conda activate ARbotics ``` activates the newly created enviorment. 
+Then go to the script [here](https://github.com/EricVoll/ARbotics/blob/master/Python/roslibpy/send_euclidean_goal_pose.py) and modify the IP-address to point to the server running the docker containers or your local host IP. 
+
+``` python
+ip ='http://127.0.0.1' 
+ip_ros ='127.0.0.1' 
+port_rest = 5000
+port_rossharp = 9090
+```
 
 The final result should look like this:
 ![done](images/you_are_done.gif)
