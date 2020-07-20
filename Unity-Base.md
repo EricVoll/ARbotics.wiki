@@ -1,1 +1,0 @@
-Describe the glue code, communication parts, ROS message interpreters, REST request senders, update cycles, runtime capabilities and touchpoints to tooltips and sensors
