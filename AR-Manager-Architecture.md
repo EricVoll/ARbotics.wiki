@@ -1,5 +1,5 @@
 ### Responsibility: 
-The following task are done by the AR-Manager: 
+The AR-Manager is responsible for the following tasks: 
 
 - Monitoring all containers and tracking the systems state. 
 - Starting and stopping containers.
