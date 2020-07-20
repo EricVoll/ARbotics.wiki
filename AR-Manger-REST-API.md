@@ -30,5 +30,5 @@ Hit the `Try it out` Button to start an instance of the UR5 component.
 
 Try it out your self to stop the Instance with the Delete Request or start an addtional UR3.
 
-Swagger-UI is especally hand for documenting REST APIs but not for quick protyping.
+Swagger-UI is especially hand for documenting REST APIs but not for quick protyping.
 For sending REST request without Swagger-UI for protyping we recommend using [Postman](https://www.postman.com/).
