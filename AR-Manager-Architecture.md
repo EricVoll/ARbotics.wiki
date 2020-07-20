@@ -43,6 +43,7 @@ class InstInfo:
 	stop: bool        # indicates external stop signal received
 	urdf_dyn: str     # urdf containing costume XML tags
 ```
+In contrast to the component information which are configured by the user, the instance information are automatically inferred during runtime.
 
 ### Systems State: 
 The systems state is represented by the configured Compnents and running Instances. The state is summarized as an state message and pubished via an AR-Manager ros-node and accessibible via the REST-API.
