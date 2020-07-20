@@ -1,0 +1,7 @@
+In this section we will illustrate how ARbotics empowers you to create your own applications. 
+For this the following steps for Off-Device Components are necessary:
+
+1. Get your ROS / Application sepcific code running in a container. 
+2. Register the new container to the AR-Manager
+3. Launching the Application
+
