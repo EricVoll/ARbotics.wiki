@@ -87,11 +87,11 @@ First, launch the ros_launch file on your ubuntu system you want to import, simi
 
 There click "Import urdf from ROS"
 
-<img src="images/robotImport1.png" width="200">
+<img src="images/robotImport1.png" width="300">
 
 apply your specific changes (such as IP-Adress etc.) and click "Read Robot Description"
 
-<img src="images/robotImport2.png" width="300">
+<img src="images/robotImport2.png" width="350">
 
 The project will then download some files via the RosBridge and create prefabs out of them.
 Create a folder with your exact robot name at "Resources/Urdf/Models/"
