@@ -1,4 +1,5 @@
 <img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
+
 # REST-API
 The Documentation for the REST-API is proviede by [Swagger-UI](https://swagger.io/tools/swagger-ui/). 
 ## SwaggerUI API-Documentation:
@@ -94,10 +95,11 @@ By adding the following tooltip-tag the user can specify a plot that is phisical
 ```
 
 The `name` specifies the name of the tooltip. The `topic` the ROS topic where the data is published and the `parent link` defines the link the plot is attached to.
-This modified XML including the appended tooltip is send via a REST-Post Request to the AR-Manager for a specified running Instance. The send XML-file will be stored in the urdf.dyn attribute of the instance in the AR-Manager. The AR-Manager pubishes the state change of the system via its ROS Node. 
+This modified XML including the appended tooltip is send via a REST-Post request to the AR-Manager for a specified running instance. The send XML-file will be stored in the urdf.dyn attribute of the instance in the AR-Manager. The AR-Manager pubishes the state change of the system via its ROS Node. 
 
-The Unity ARRobotInteraction.Base constantly monitors the incomeing URDF files and can detect the newly or updated tooltip tag. According to this ARRobotInteraction.Data creates a new plot that can be activated or deactivated by the operator of the HoloLens. 
+The Unity ARRobotInteraction.Base constantly monitors the incomeing URDF files and can detect the newly or updated tooltip tag. According to this ARRobotInteraction.Data creates a new plot that can be activated or deactivated by the operator of the HoloLens.
 
+On the right you can see the highlighted TODO describe images
 
 <img align="right" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_plot_planning_robot2.png" alt="Logo" width="400" height="225"/>
 <img align="left" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_planning_done2.png" alt="Logo" width="400" height="225"/>
