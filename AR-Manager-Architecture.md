@@ -7,7 +7,7 @@ The following task are done by the AR-Manager:
 - Publishing the systems state.
 
 ### Components: 
-We introduced the term ROS-Component and Unity-Component. Each component offers a certain functunality that can be started. ROS-Components are contained in Docker-Containers. A short example and further reference on how to virtualize your application code is given in [Registering new Containers](Registering-new-Containers). Each component has to be configured by the user container and registered to the AR-Manager by the user. How to register new components is illustrated in [Registering new Containers](Registering-new-Containers) and can be performed on-and offline.
+We introduced the term ROS-Component and Unity-Component. Each component offers a certain functunality that can be started. ROS-Components are contained in Docker-Containers. A short example and further reference on how to virtualize your application code is given in [Creating new Containers](Creating-new-Containers). Each component has to be configured by the user container and registered to the AR-Manager by the user. How to register new components is illustrated in [Registering new Containers](Registering-new-Containers) and can be performed on-and offline.
 
 Each component includes the following information: 
 ```
