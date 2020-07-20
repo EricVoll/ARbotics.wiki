@@ -1,1 +1,2 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="250" height="250"/>
 Describe what is in a docker component, where the yaml files are, and what controls the docker containers (kills, launches them)

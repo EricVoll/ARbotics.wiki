@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 # Augmented Reality Plots
 
 Augmented reality plots provide functionality to display any rendered 2D data inside the augmented reality. We do not use Unity as plot renderer, controversely to what one might expect.

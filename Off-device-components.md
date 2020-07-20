@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 We provide multiple Docker Images in ```Docker``` showing the full functionality of our framework.
 
 ### Provided Images Overview 

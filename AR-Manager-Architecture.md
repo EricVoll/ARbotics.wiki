@@ -1,4 +1,7 @@
 ### Responsibility: 
+
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
+
 The AR-Manager is responsible for the following tasks: 
 
 - Monitoring all containers and tracking the systems state. 

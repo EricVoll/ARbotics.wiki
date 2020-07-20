@@ -1,4 +1,6 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 ## Docker compose
+
 An easiesy way to manage and run mutiple containers is using docker-compose.
 You can create one yaml-file that includes the configuration for all containers.
 

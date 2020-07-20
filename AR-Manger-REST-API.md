@@ -1,5 +1,5 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 ## REST-API
-
 The Documentation for the REST-API is proviede by [Swagger-UI](https://swagger.io/tools/swagger-ui/). 
 ### SwaggerUI API-Documentation:
 Swagger-ui is an open source project to document REST-APIs. The complete configuration of the Webside is provided by a single json config at ```Docker\swagger_config\AR-Manager_swagger_cfg.json```. 

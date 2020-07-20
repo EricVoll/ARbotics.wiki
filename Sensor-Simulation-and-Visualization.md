@@ -4,7 +4,7 @@ Sensor Simulation and Visualization part deal with Unity Assets such as Camera, 
 In our framework access to the sensors is easily done with a _Sensor Main Menu_ as in Fig 1. The _Sensor Main Menu_ can be accessed from sensor option menus from each sensor as well.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="250">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu.PNG" width="450" height="250">
 </p>
 <p align="center">
 <b>Fig 1. Sensor Main Menu</b>
@@ -13,7 +13,7 @@ In our framework access to the sensors is easily done with a _Sensor Main Menu_ 
 Under the _Sensor Main Menu_ options for sensors to deploy can be selected. This is shown in Fig 2. below. The dropwdown menu can be extended.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG" width="450" height="280">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/SensorMainMenu_Selection.PNG" width="450" height="280">
 </p>
 <p align="center">
 <b>Fig 2. Sensor Main Menu Options</b>
@@ -26,7 +26,7 @@ After the selection, the selected sensor will pop-up in a pre-defined coordinate
 Camera sensor allows for the simulation of the Field of View (FoV) of the camera to deploy. With such a simulation, selecting the correct camera model and lenses is a very intuitive task. The camera provides few options to configure according to your needs, these options can be seen in Fig 3. below.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG" width="450" height="380">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptions.PNG" width="450" height="380">
 </p>
 <p align="center">
 <b>Fig 3. Camera Options</b>
@@ -49,7 +49,7 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 2D-Lidar sensor allows users to simulate Lidar rays on a horizontal plane. Such a sensor is applicable when laser-based applications are needed. The options provided for the 2D-Lidar are intuitive and these options can be seen in Fig 4. below.
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="320">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.PNG" width="450" height="320">
 </p>
 <p align="center">
 <b>Fig 4. 2D Lidar Options</b>
@@ -65,7 +65,7 @@ Camera sensor allows for the simulation of the Field of View (FoV) of the camera
 **Note**: All the scripts in `/Tooltips/Assets/ARRobotInteraction.Sensor/Scripts/3DLidarSensor/` are originating from [the original 3D Lidar Repository](https://github.com/ptibom/Lidar-Simulator)
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="450">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptions.PNG" width="400" height="450">
 </p>
 
 <p align="center">
@@ -126,7 +126,7 @@ The demo scene `DemoScene.unity` located in `Tooltips/Assets/ARRobotInteraction.
 Below visual illustrates how to operate the Sensor Main Menu initializing a camera sensor:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/Main%20Selection%20Menu.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/Main%20Selection%20Menu.gif">
 </p>
 <p align="center">
 <b>Main Menu Demo</b>
@@ -136,7 +136,7 @@ Below visual illustrates how to operate the Sensor Main Menu initializing a came
 
 An illustration of how to access the camera options menu is shown in the visual below. The access to the option menus is a timer on the sensor itself.
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif" width="600" height="425">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/CameraOptionsMenu.gif" width="600" height="425">
 </p>
 <p align="center">
 <b>Camera Options Menu</b>
@@ -145,7 +145,7 @@ An illustration of how to access the camera options menu is shown in the visual 
 The _Basic Camera Frustum View_ feature and related options are shown below:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/BasicFrustumView.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/BasicFrustumView.gif">
 </p>
 <p align="center">
 <b>Basic Camera Frustum View</b>
@@ -154,7 +154,7 @@ The _Basic Camera Frustum View_ feature and related options are shown below:
 The _Advanced Camera Frustum View_ feature and related options can be seen below:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/AdvancedFrustumView.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/AdvancedFrustumView.gif">
 </p>
 <p align="center">
 <b>Advanced Camera Frustum View</b>
@@ -166,7 +166,7 @@ The _Advanced Camera Frustum View_ feature and related options can be seen below
 An illustration of how to access the 2D Lidar options menu is given as:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarMenu.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarMenu.gif">
 </p>
 <p align="center">
 <b>2D Lidar Menu Access</b>
@@ -175,7 +175,7 @@ An illustration of how to access the 2D Lidar options menu is given as:
 Toggling the FoV of the 2D Lidar and related options are illustrated in the below visual:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/2DLidarOptions.gif">
 </p>
 <p align="center">
 <b>2D Lidar Features</b>
@@ -186,7 +186,7 @@ Toggling the FoV of the 2D Lidar and related options are illustrated in the belo
 How to access the 3D Lidar options menu is shown below:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptionMenu.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarOptionMenu.gif">
 </p>
 <p align="center">
 <b>3D Lidar Menu Access</b>
@@ -195,7 +195,7 @@ How to access the 3D Lidar options menu is shown below:
 The control interface of the 3D Lidar and the collected point cloud is illustrated in the visual:
 
 <p align="center">
-<img src="https://github.com/luchspeter/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarFeatures.gif">
+<img src="https://github.com/EricVoll/3D_Vision_AR_RobotVis/blob/Turcan/TurcanImages/3DLidarFeatures.gif">
 </p>
 <p align="center">
 <b>3D Lidar Features</b>

@@ -1,1 +1,0 @@
-Explain the json-bodies, resources, URLs etc.

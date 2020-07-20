@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 To use the full capability and maintaine a clean project structure we recommend virtualizing your application ROS code. To accomplish this you have to create a custom images containg your application code. 
 
 This is done by Dockerfiles. We provided **ros1_base** and **ros2_base** containers which can be used as default templates to integrate your ROS packages or other code.

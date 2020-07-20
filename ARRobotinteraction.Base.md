@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 This component is the center of the Unity Side of this framework. It handles the communication (REST & adapted ROS#), URDF-Robot instance management and it uses the ARRobotinteraction.Data & ARRobotinteraction.Sensor namespace to fulfil the user's wishes.
 
 Every scene must have an instance of the `RosConnector` prefab, which is pre-configured and located in the "ARRobotInteraction.Base/prefabs" folder. This GameObject has multiple Scripts attached to it:

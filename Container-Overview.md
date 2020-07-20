@@ -1,3 +1,4 @@
+<img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
 All docker container we provide are available on DockerHub at https://hub.docker.com/u/jonasfrey96
 
 Provide docker containers:
