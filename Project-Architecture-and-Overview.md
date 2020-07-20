@@ -6,6 +6,7 @@ The architecture of this framework is split into two main parts:
 
 The Off-Device (1) is a hardware (Server, PC, ...) hosting containers (3), (4) and (5). The AR-HMD is an Augmented Reality Head Mounted Device running a Unity-Application.
 These are the nubmered components of the architecture:
+
 (1)  Off-Device:  Hardware that hosts containers for com-putationally costly tasks
 
 (2)  AR-HMD: Standard Augmented Reality devices run-ning Unity
