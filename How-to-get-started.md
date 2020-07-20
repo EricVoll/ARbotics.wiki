@@ -17,7 +17,7 @@ Might work with the new (2020) Unity for Linux versions, but we could not test i
 - Install python 3 (we recommend [miniconda](https://docs.conda.io/en/latest/miniconda.html))
 - Install python packages: `pip install roslibpy TODO OTHER PACKAGES`
 
-- Download the [MRTK](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases)
+- Download the [MRTK](https://github.com/Microsoft/MixedRealityToolkit-Unity/releases) version 2.3
 
 
 # Unity Build Phase
