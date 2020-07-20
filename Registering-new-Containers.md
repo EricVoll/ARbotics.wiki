@@ -2,7 +2,7 @@ We provide two options to register new containers to the AR_Manger.
 
 ### Offline registration: 
 The first option is to adjust the standard configuration file provided in ```AR_Manager/src/cfg/cfg_ros_comp.yml```
-This file is loaded during the initalization Phase of the AR_Manager and contains standard functionality of the ARbotics.
+This file is loaded during the initialization phase of the AR_Manager and contains the standard functionality of the ARbotics.
 
 Each component must include the following parameters:
 ``` yaml
@@ -17,12 +17,12 @@ urdf:
 The `urdf` and `docker` tags are only used for components of type ros.
 
 The `urdf` is the xml-File serialized as a string.
-The `docker` parameter offer to include Docker run parameters to the configured container. All arguments are the same as in the offical docker python API.
-All arguments present in the docker run command are passed as a argument and found here: https://docker-py.readthedocs.io/en/stable/containers.html
+The `docker` parameter offer to include Docker run parameters to the configured container. All arguments are the same as in the official docker python API.
+All arguments present in the docker run command are passed as an argument and found here: https://docker-py.readthedocs.io/en/stable/containers.html
 
 ### Online registration:
 New components can be registered at the server during runtime. 
-Sending a REST-Post request to the AR-Server with the same component specificaton as introduced for offline registration in the json-body of the REST request will add the specified component. 
+Sending a REST-Post request to the AR-Server with the same component specification as introduced for offline registration in the JSON-body of the REST request will add the specified component. 
 
 We provided an example in SwaggerUI on how to add the new robot UR6:
 
@@ -39,7 +39,7 @@ https://docker-py.readthedocs.io/en/stable/containers.html
 Parameters:	
 image (str) – The image to run.
 command (str or list) – The command to run in the container.
-auto_remove (bool) – enable auto-removal of the container on daemon side when the container’s process exits.
+auto_remove (bool) – enable auto-removal of the container on the daemon side when the container’s process exits.
 blkio_weight_device – Block IO weight (relative device weight) in the form of: [{"Path": "device_path", "Weight": weight}].
 blkio_weight – Block IO weight (relative weight), accepts a weight value between 10 and 1000.
 cap_add (list of str) – Add kernel capabilities. For example, ["SYS_ADMIN", "MKNOD"].
@@ -69,8 +69,8 @@ dns (list) – Set custom DNS servers.
 dns_opt (list) – Additional options to be added to the container’s resolv.conf file.
 dns_search (list) – DNS search domains.
 domainname (str or list) – Set custom DNS search domains.
-entrypoint (str or list) – The entrypoint for the container.
-environment (dict or list) – Environment variables to set inside the container, as a dictionary or a list of strings in the format ["SOMEVARIABLE=xxx"].
+entrypoint (str or list) – The entry point for the container.
+environment (dict or list) – Environment variables to set inside the container, like a dictionary or a list of strings in the format ["SOMEVARIABLE=xxx"].
 extra_hosts (dict) – Additional hostnames to resolve inside the container, as a mapping of hostname to IP address.
 group_add (list) – List of additional group names and/or IDs that the container process will run as.
 healthcheck (dict) – Specify a test to perform to check that the container is healthy.
@@ -85,11 +85,11 @@ links (dict) – Mapping of links using the {'container': 'alias'} format. The a
 log_config (LogConfig) – Logging configuration.
 lxc_conf (dict) – LXC config.
 mac_address (str) – MAC address to assign to the container.
-mem_limit (int or str) – Memory limit. Accepts float values (which represent the memory limit of the created container in bytes) or a string with a units identification char (100000b, 1000k, 128m, 1g). If a string is specified without a units character, bytes are assumed as an intended unit.
+mem_limit (int or str) – Memory limit. Accepts float values (which represent the memory limit of the created container in bytes) or a string with a units identification char (100000b, 1000k, 128m, 1g). If a string is specified without the character of a unit, bytes are assumed as an intended unit.
 mem_reservation (int or str) – Memory soft limit.
 mem_swappiness (int) – Tune a container’s memory swappiness behavior. Accepts number between 0 and 100.
 memswap_limit (str or int) – Maximum amount of memory + swap a container is allowed to consume.
-mounts (list) – Specification for mounts to be added to the container. More powerful alternative to volumes. Each item in the list is expected to be a docker.types.Mount object.
+mounts (list) – Specification for mounts to be added to the container. More powerful alternative to volumes. Each item on the list is expected to be a docker.types.Mount object.
 name (str) – The name for this container.
 nano_cpus (int) – CPU quota in units of 1e-9 CPUs.
 network (str) – Name of the network this container will be connected to at creation time. You can connect to additional networks using Network.connect(). Incompatible with network_mode.
@@ -97,11 +97,11 @@ network_disabled (bool) – Disable networking.
 network_mode (str) –
 One of:
 
-bridge Create a new network stack for the container on on the bridge network.
-none No networking for this container.
+bridge: Create a new network stack for the container on the bridge network.
+none: No networking for this container.
 container:<name|id> Reuse another container’s network stack.
-host Use the host network stack.
-Incompatible with network.
+host: Use the host network stack.
+Incompatible with the network.
 
 oom_kill_disable (bool) – Whether to disable OOM killer.
 oom_score_adj (int) – An integer value containing the score given to the container in order to tune OOM killer preferences.
@@ -121,7 +121,7 @@ A tuple of (address, port) if you want to specify the host interface. For exampl
 A list of integers, if you want to bind multiple host ports to a single container port. For example, {'1111/tcp': [1234, 4567]}.
 privileged (bool) – Give extended privileges to this container.
 publish_all_ports (bool) – Publish all ports to the host.
-read_only (bool) – Mount the container’s root filesystem as read only.
+read_only (bool) – Mount the container’s root filesystem as read-only.
 remove (bool) – Remove the container when it has finished running. Default: False.
 restart_policy (dict) –
 Restart the container when it exits. Configured as a dictionary with keys:
