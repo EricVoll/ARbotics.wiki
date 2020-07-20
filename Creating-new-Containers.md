@@ -7,7 +7,7 @@ Today it is common to virtualize yor ROS-packages so you might find a prebuild I
 
 If no Docker Image is provided creating your own one is as easy as running a few lines in the command line to install the package. 
 The example ros1_ur Dockerfile looks like this. 
-```
+```yaml
 # Inheriting from ros1_base image
 FROM ros1_base:latest
 
