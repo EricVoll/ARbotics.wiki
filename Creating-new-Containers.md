@@ -1,10 +1,10 @@
 <img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
-To use the full capability and maintaine a clean project structure we recommend virtualizing your application ROS code. To accomplish this you have to create a custom images containg your application code. 
+To use the full capability and maintain a clean project structure we recommend virtualizing your application ROS code. To accomplish this you have to create custom images containing your application code. 
 
 This is done by Dockerfiles. We provided **ros1_base** and **ros2_base** containers which can be used as default templates to integrate your ROS packages or other code.
 More information can be found in the [offical Docker reference](https://docs.docker.com/get-started/part2/).
 
-Today it is common to virtualize yor ROS-packages so you might find a prebuild images at [DockerHub](https://hub.docker.com/) containing the relevant drivers and code for your target system. 
+Today it is common to virtualize your ROS-packages so you might find a prebuild images at [DockerHub](https://hub.docker.com/) containing the relevant drivers and code for your target system. 
 
 If no Docker image is provided creating your own one is as easy as running a few lines in the command line to install the package. 
 The example ros1_ur Dockerfile looks like this. 
