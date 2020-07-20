@@ -97,4 +97,4 @@ The project will then download some files via the RosBridge and create prefabs o
 Create a folder with your exact robot name at "Resources/Urdf/Models/"
 
 ![](images/robotImport3.png)
-
+<img src="images/robotImport3.png" width="200">
