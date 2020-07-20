@@ -1,5 +1,5 @@
 <img align="right" src="https://github.com/EricVoll/ARbotics/blob/master/Docs/Logo.png" alt="Logo" width="50" height="50"/>
-Explains how run the Demo applications from scratch.
+Explains how to run the Demo applications from scratch.
 
 # Requirements
 
@@ -22,7 +22,7 @@ Might work with the new (2020) Unity for Linux versions, but we could not test i
   We need the 4 `*.unitypackage` files.
 
 - Install Visual Studio (we used the community edition). 
-  We provide a working modules config [here](https://github.com/EricVoll/ARbotics/blob/master/.config/.vsconfig).
+  We provide a working module config file [here](https://github.com/EricVoll/ARbotics/blob/master/.config/.vsconfig).
 
 
 # Unity Build Phase
@@ -52,7 +52,7 @@ Spawn a new robot (here UR5) by sending a POST request to `/Instances`:
 
 You can start a demo scene in unity now to verify that the robot is up and running. 
 It should appear shortly after the scene is started.
-We recommend to use `HololensEmpty` for this test.
+We recommend using `HololensEmpty` for this test.
 
 ## Client Steps
 ```
@@ -97,7 +97,7 @@ git clone https://github.com/EricVoll/ARbotics
 
   If this is your first build, you have to `Switch Platform` to build and UWP (Hololens) app.
   After this step, press `Build` and select a new, empty folder as your target location. 
-  Building takes a while (5-10 mins).
+  Building process takes a while (5-10 mins).
 
 
 
@@ -113,20 +113,20 @@ and enter the device IP address here:
 
 Visual Studio uses the ip for debugging as well as release builds!
 Boot the Hololens and keep it awake during the build, the final bundle will be directly deployed to the HMD.
-We recommend to use the app `Microsoft HoloLens` to connect to the device simultaneously to check its state.
+We recommend using the app `Microsoft HoloLens` to connect to the device simultaneously to check its state.
 ![](images/hololens_app.png)
 
 # Python Script
 After you see a robot up and running, use the python for prototyping. 
 We provide an example script [here](https://github.com/EricVoll/ARbotics/blob/master/Python/roslibpy/send_euclidean_goal_pose.py).
-It allows to show enable / disable data sources via python and display plots in the AR world. This script is meant to be executed on your developer laptop. It communicates with the rosbridge server. The IP has to be configured in the script. The script also shows how to efficiently plot data using MatplotLib.
+It allows us to show enable / disable data sources via python and display plots in the AR world. This script is meant to be executed on your developer laptop. It communicates with the rosbridge server. The IP has to be configured in the script. The script also shows how to efficiently plot data using MatplotLib.
 
 The final result should look like this:
 ![done](images/you_are_done.gif)
 
 # Import a new Robot
-One caviat of this framework at the moment is that robot models have to be imported once in editor mode, before they can be used in a built application.
-For this we prepared a Unity-project called `RosSharpRobotImporter`, which contains a (minimally) modified version of the original ROS# repository. 
+One caveat of this framework at the moment is that robot models have to be imported once in editor mode before they can be used in a built application.
+For this, we prepared a Unity-project called `RosSharpRobotImporter`, which contains a (minimally) modified version of the original ROS# repository. 
 
 First, launch the ros_launch file on your ubuntu system you want to import, similarly to [this example](https://github.com/EricVoll/ARbotics/blob/master/Docker/ros1_anymal/standalone_ar.launch).
 
@@ -143,4 +143,4 @@ Create a folder with your exact robot name at "Resources/Urdf/Models/"
 
 <img src="images/robotImport3.png" width="200">
 
-For a more detailled description refer to [the original Ros# Wiki](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_TransferURDFFromROS), which should also work with the adapted versions of ROS# used in this repository.
+For a more detailed description refer to [the original Ros# Wiki](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_TransferURDFFromROS), which should also work with the adapted versions of ROS# used in this repository.
