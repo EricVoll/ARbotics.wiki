@@ -4,7 +4,7 @@ Explains how run the Demo applications from scratch.
 
 ## Server (pref. Linux / Windows)
 Windows as a host performs not very stable for complex docker network scenarios. The machine might crash severely (blue-screen).
-We recommend using Linux for this machine but it  can be the same computer as the development machine.
+We recommend using Linux for this machine but it can be the same computer as the development machine.
 
 - Install a container environment. For beginners, we recommend [docker](https://docs.docker.com/get-docker/).
 - Install [docker-compose](https://docs.docker.com/compose/install/)
@@ -32,10 +32,9 @@ Preparing the client and the server can be done simultaneously.
 ```
 git clone https://github.com/EricVoll/ARbotics
 cd ARbotics/Docker
-docker-compose build .     # (takes a while)
 docker-compose up
 ```
-
+Open the Swagger API at `<server ip>:5001`
 
 ## Client Steps
 ```
@@ -45,13 +44,28 @@ git clone https://github.com/EricVoll/ARbotics
   ![](images/import_unity_hub.png)
 - Start the project, then import MRTK to the assets, using this [guide](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/GettingStartedWithTheMRTK.html)
 
-- Find the demo scene in the assets (`Scenes/OutlineExamples1`).
+- Find the demo scene in the assets (`Scenes`).
+  We provide some examples:
+   - Hololens: Scenes that are meant to be run on an Hololens 1.
+     - `HololensEmpty`: Empty scene with no contents, will render the environment meshes and robots on Hololens.
+     - `HololensSensors`: Same as `HololensEmpty` but with the sensors manager included.
+   - Plots: 
+     - `PlotsDemo`: Scene that demonstrates the plots. 
+       Intended to be used with Unity's play feature.
+   - Sensors:
+     - `SensorsDemo`: Scene that demonstrates the sensors.
+       Intended to be used with Unity's play feature.
   
   _Potential Unity Bug_: MRTK might fail to detect the custom profile. Check:
   ![](images/sensors_profile_bug_1.png)
 
   if the `SensorsProfile` is not selected, use the right-click `Reimport` functionality on profiles:
   ![](images/sensors_profile_bug_2.png)
+
+
+- Change the ROS bridge server IPv4 / URL to point to your server:
+![](images/server_ip_project.png)
+
 
 - Start a build:
   
@@ -75,8 +89,6 @@ and enter the device IP address here:
 
 ![](images/vs_properties_menu.png)
 ![](images/vs_ip_address_field.png)
-
-
 
 
 # Import a new Robot
