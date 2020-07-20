@@ -7,4 +7,4 @@ The Unity side can be split into 3 categories.
 2. ARRobotInteraction.Data: Data visualization (plots)
 3. ARRobotInteraction.Sensor: Sensor simulation and visualization
 
-Additionally there is the Ros# library, which was massivley changed from its original repository to be runtime capable.
+Additionally there is the [Ros# library](https://github.com/EricVoll/ARbotics/tree/master/RosSharp), which was massivley changed from its original repository to be runtime capable.
