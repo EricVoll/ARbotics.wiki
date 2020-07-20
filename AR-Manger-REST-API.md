@@ -10,7 +10,6 @@ We refer the reader to the documentation Swager-ui for further instructions on h
 cd Docker 
 sudo docker-compose up
 ```
-If the images are not build, all images will be build. This might take several minutes.
 After successfully running the command the AR-Manager is ready to accept REST requests to start and stop containers.
 
 You should see the following output: 
