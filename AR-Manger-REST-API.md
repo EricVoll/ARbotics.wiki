@@ -99,8 +99,8 @@ This modified XML including the appended tooltip is send via a REST-Post Request
 The Unity ARRobotInteraction.Base constantly monitors the incomeing URDF files and can detect the newly or updated tooltip tag. According to this ARRobotInteraction.Data creates a new plot that can be activated or deactivated by the operator of the HoloLens. 
 
 
-<img align="right" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_plot_planning_robot2.png" alt="Logo" width="533" height="300"/>
-<img align="left" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_planning_done2.png" alt="Logo" width="533" height="300"/>
+<img align="right" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_plot_planning_robot2.png" alt="Logo" width="400" height="225"/>
+<img align="left" src="https://github.com/EricVoll/ARbotics/wiki/images/Report/acc_planning_done2.png" alt="Logo" width="400" height="225"/>
 
 
 
