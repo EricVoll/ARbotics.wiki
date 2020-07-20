@@ -1,7 +1,7 @@
 ## REST-API
 
 The Documentation for the REST-API is proviede by [Swagger-UI](https://swagger.io/tools/swagger-ui/). 
-### SwaggerUI API-Documentation
+### SwaggerUI API-Documentation:
 Swagger-ui is an open source project to document REST-APIs. The complete configuration of the Webside is provided by a single json config at ```Docker\swagger_config\AR-Manager_swagger_cfg.json```. 
 We refer the reader to the documentation Swager-ui for further instructions on how to extend this API-Documentation. 
 
@@ -18,7 +18,7 @@ You should see the following output:
 
 The rest server can be accessed on port 5000 of the local host network.
 
-#### Exploring the API
+#### Exploring the API:
 By navigating in the Webbrowser of your choice to http://localhost:5001 the Swagger-ui REST-API documentation can be accessed.
 
 TODO Update the cfg file to get clean API TEXT
