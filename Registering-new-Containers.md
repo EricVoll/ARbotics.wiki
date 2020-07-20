@@ -1,4 +1,6 @@
 We provide two options to register new containers to the AR_Manger.
+
+### Offline registration: 
 The first option is to adjust the standard configuration file provided in ```AR_Manager/src/cfg/cfg_ros_comp.yml```
 This file is loaded during the initalization Phase of the AR_Manager and contains standard functionality of the ARbotics.
 
@@ -17,6 +19,21 @@ The `urdf` and `docker` tags are only used for components of type ros.
 The `urdf` is the xml-File serialized as a string.
 The `docker` parameter offer to include Docker run parameters to the configured container. All arguments are the same as in the offical docker python API.
 All arguments present in the docker run command are passed as a argument and found here: https://docker-py.readthedocs.io/en/stable/containers.html
+
+### Online registration:
+New components can be registered at the server during runtime. 
+Sending a REST-Post request to the AR-Server with the same component specificaton as introduced for offline registration in the json-body of the REST request will add the specified component. 
+
+We provided an example in SwaggerUI on how to add the new robot UR6:
+
+![](images/REST-Post-AvailComps.png)
+
+
+
+
+
+### Docker Run Parameter Reference
+https://docker-py.readthedocs.io/en/stable/containers.html
 
 ```
 Parameters:	
