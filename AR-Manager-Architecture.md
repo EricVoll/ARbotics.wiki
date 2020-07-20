@@ -10,7 +10,7 @@ The AR-Manager is responsible for the following tasks:
 We introduced the term ROS-Component and Unity-Component. Each component offers a certain functunality that can be started. ROS-Components are contained in Docker-Containers. A short example and further reference on how to virtualize your application code is given in [Creating new Containers](Creating-new-Containers). Each component has to be configured by the user container and registered to the AR-Manager by the user. How to register new components is illustrated in [Registering new Containers](Registering-new-Containers) and can be performed on-and offline.
 
 Each component includes the following information: 
-```
+``` python
 @dataclass_json
 class AvailCompInfo:
 	pretty_name: str     # Unique name for GUI
@@ -19,7 +19,7 @@ class AvailCompInfo:
 	comp_type: str       # ros or unity
 ```
 ROS components additionally contain information about the URDF and how to start the container. 
-```
+``` python
 @dataclass_json
 class RosCompInfo:
 	urdf_stat: str       # URDF describing the component
@@ -31,7 +31,7 @@ Instancating an availalbe component creats an instance of the given component. T
 Instances can be started and stopped via the REST-API which is documented in the [Communication](Communication) section.
 
 An instance contains the following information and is linked to the component it is created from: 
-```
+``` python
 @dataclass_json
 class InstInfo:
 	inst_id : int     # unique ID 
