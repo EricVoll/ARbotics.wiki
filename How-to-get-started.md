@@ -139,7 +139,7 @@ Start the python script with:
 python Python/roslibpy/send_euclidean_goal_pose.py 
 ```
 In the terminal you can now add or delete plots with specified keys.
-
+![done](images/FPS_Plot.png)
 
 The final result should look like this:
 ![done](images/you_are_done.gif)
