@@ -82,5 +82,19 @@ and enter the device IP address here:
 # Import a new Robot
 One caviat of this framework at the moment is that robot models have to be imported once in editor mode, before they can be used in a built application.
 For this we prepared a Unity-project called `RosSharpRobotImporter`, which contains a (minimally) modified version of the original ROS# repository. 
+
+First, launch the ros_launch file on your ubuntu system you want to import, similarly to [this example](https://github.com/EricVoll/ARbotics/blob/master/Docker/ros1_anymal/standalone_ar.launch).
+
+There click "Import urdf from ROS"
+
 ![](images/robotImport1.png)
+
+apply your specific changes (such as IP-Adress etc.) and click "Read Robot Description"
+
+![](images/robotImport2.png)
+
+The project will then download some files via the RosBridge and create prefabs out of them.
+Create a folder with your exact robot name at "Resources/Urdf/Models/"
+
+![](images/robotImport3.png)
 
