@@ -55,7 +55,7 @@ More information about State Messages representing the systems state and how to 
 To Implement the REST-API we used [Flask](https://flask.palletsprojects.com/en/1.1.x/) an OpenSource lightweight python web development framework.
 #### Virtualizing the AR-Manager: 
 To allow the AR-Manager to start and stop containers on the host system, we had to break the sandbox between the host system and the AR-Manager container. We included the running docker daemon of the host system into the AR-Manager container. This can be done in the docker run commandd by mapping the following volume:
-```
+``` yaml
 volumes:
    - /var/run/docker.sock:/var/run/docker.soc
 ```
