@@ -97,4 +97,5 @@ The project will then download some files via the RosBridge and create prefabs o
 Create a folder with your exact robot name at "Resources/Urdf/Models/"
 
 <img src="images/robotImport3.png" width="200">
-For a more detailled description refer to [https://github.com/siemens/ros-sharp/wiki/User_App_ROS_TransferURDFFromROS](the original Ros# Wiki), which should also work with the adapted versions of ROS# used in this repository.
+
+For a more detailled description refer to [the original Ros# Wiki](https://github.com/siemens/ros-sharp/wiki/User_App_ROS_TransferURDFFromROS), which should also work with the adapted versions of ROS# used in this repository.
