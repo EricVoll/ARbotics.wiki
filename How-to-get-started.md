@@ -14,7 +14,7 @@ We recommend using Linux for this machine but it can be the same computer as the
 ## Development Machine (Windows)
 Might work with the new (2020) Unity for Linux versions, but we could not test it during development.
 
-- Install [Unity](https://unity3d.com/de/get-unity/download) version: TODO VERSION
+- Install [Unity](https://unity3d.com/de/get-unity/download) version: 2019.3.7f1
 - Install python 3 (we recommend [miniconda](https://docs.conda.io/en/latest/miniconda.html))
 - Install python packages: `pip install roslibpy TODO OTHER PACKAGES`
 
