@@ -18,6 +18,5 @@
 - [State Messages](State-Messages)
 - [AR Manager REST API](AR-Manger-REST-API)
 - [AR Manager ROS-Node](AR-Manger-ROS-Node)
-- [Prototyping with roslibpy](Prototyping-with-roslibpy)
 
 ## [How to get started](How-to-get-started)
