@@ -121,6 +121,9 @@ After you see a robot up and running, use the python for prototyping.
 We provide an example script [here](https://github.com/EricVoll/ARbotics/blob/master/Python/roslibpy/send_euclidean_goal_pose.py).
 It allows to show enable / disable data sources via python and display plots in the AR world. This script is meant to be executed on your developer laptop. It communicates with the rosbridge server. The IP has to be configured in the script. The script also shows how to efficiently plot data using MatplotLib.
 
+The final result should look like this:
+![done](images/you_are_done.gif)
+
 # Import a new Robot
 One caviat of this framework at the moment is that robot models have to be imported once in editor mode, before they can be used in a built application.
 For this we prepared a Unity-project called `RosSharpRobotImporter`, which contains a (minimally) modified version of the original ROS# repository. 
